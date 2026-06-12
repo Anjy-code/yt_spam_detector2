@@ -5,6 +5,7 @@ import numpy as np
 
 app = Flask(__name__)
 
+nltk.download('punkt')
 model = joblib.load("model/model.pkl")
 vectorizer = joblib.load("model/vectorizer.pkl")
 encoder = joblib.load("model/encoder.pkl")
